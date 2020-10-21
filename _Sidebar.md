@@ -1,3 +1,3 @@
-# Test sidebar
+### Test sidebar
 
 - Menu 1
